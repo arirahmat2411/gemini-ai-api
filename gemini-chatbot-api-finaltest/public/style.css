@@ -1,0 +1,136 @@
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #1a1c1e;
+  /* Warna gelap industrial */
+  margin: 0;
+  padding: 0;
+  color: #e2e2e2;
+}
+
+.container {
+  max-width: 500px;
+  margin: 60px auto;
+  background: #25282c;
+  /* Card background lebih gelap */
+  padding: 0;
+  /* Padding nol agar header bisa full-width */
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  overflow: hidden;
+  border: 1px solid #333;
+}
+
+h1 {
+  text-align: center;
+  margin: 0;
+  padding: 25px;
+  background: #ff5722;
+  color: #fff;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  position: relative;
+}
+
+h1::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 6px;
+  background: repeating-linear-gradient(45deg,
+      #ffc107,
+      #ffc107 10px,
+      #000 10px,
+      #000 20px);
+}
+
+.chat-box {
+  height: 450px;
+  overflow-y: auto;
+  padding: 20px;
+  background-color: #1e2124;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Custom Scrollbar */
+.chat-box::-webkit-scrollbar {
+  width: 6px;
+}
+
+.chat-box::-webkit-scrollbar-thumb {
+  background: #444;
+  border-radius: 10px;
+}
+
+.message {
+  margin: 0;
+  padding: 10px 16px;
+  border-radius: 15px;
+  max-width: 85%;
+  line-height: 1.5;
+  font-size: 14px;
+  position: relative;
+}
+
+.message.user {
+  background-color: #ff5722;
+  /* User menggunakan warna aksen */
+  color: white;
+  align-self: flex-end;
+  border-bottom-right-radius: 2px;
+}
+
+.message.bot {
+  background-color: #33383e;
+  color: #e2e2e2;
+  align-self: flex-start;
+  border-bottom-left-radius: 2px;
+  border: 1px solid #444;
+}
+
+form {
+  display: flex;
+  gap: 8px;
+  padding: 20px;
+  background: #25282c;
+  border-top: 1px solid #333;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 12px 18px;
+  border-radius: 8px;
+  /* Lebih kotak agar berkesan industrial */
+  border: 1px solid #444;
+  background-color: #1a1c1e;
+  color: white;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.3s;
+}
+
+input[type="text"]:focus {
+  border-color: #ff5722;
+}
+
+button {
+  padding: 10px 24px;
+  border: none;
+  background-color: #ff5722;
+  color: white;
+  border-radius: 8px;
+  font-weight: bold;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #e64a19;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(255, 87, 34, 0.3);
+}
